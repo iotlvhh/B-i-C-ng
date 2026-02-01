@@ -68,8 +68,9 @@
 </script>
 </head>
   <body>
-    <div id="root"></div>
-    <script>
+   <div id="root"></div>
+   <script type="module" src="/index.tsx"></script>
+   <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
           navigator.serviceWorker.register('./sw.js')
@@ -81,7 +82,6 @@
             });
         });
       }
-    <script type="module" src="/index.tsx"></script>
-    </script>
+   </script>
   </body>
 </html>
