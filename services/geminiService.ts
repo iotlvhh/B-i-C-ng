@@ -28,7 +28,7 @@ export const restoreImage = async (
     throw new Error("API Key is missing in environment variables.");
   }
 
-  const modelName = 'gemini-2.5-flash-image'; 
+  const modelName = 'gemini-3-flash-preview'; 
   // 'gemini-2.5-flash-image' is efficient for general editing tasks. 
   // For higher fidelity, one might check if 'gemini-3-pro-image-preview' is available and keys are set up, 
   // but sticking to flash-image for general reliability per instructions without paid key enforcement flow here.
